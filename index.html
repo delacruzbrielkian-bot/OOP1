@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Attendance Checker</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="app">
+<header><div><p class="eyebrow">STUDENT ATTENDANCE MANAGEMENT</p><h1>Attendance Checker</h1><p class="muted">A simple attendance management system.</p></div><div class="date"><small>Today</small><strong id="todayDate"></strong></div></header>
+<section class="identity"><div><small>PROJECT DEVELOPER</small><strong>Briel Kian Dela Cruz</strong></div><div><small>STUDENT ID</small><strong>25-0253</strong></div></section>
+<section class="stats"><article>Total students<strong id="totalCount">0</strong></article><article>Present<strong id="presentCount">0</strong></article><article>Absent<strong id="absentCount">0</strong></article><article>Attendance rate<strong id="attendanceRate">0%</strong></article></section>
+<section class="panel"><h2>Add a student</h2><form id="studentForm"><label>Student name<input id="studentName" required maxlength="70" placeholder="Student name"></label><label>Student ID<input id="studentId" required maxlength="30" placeholder="Student ID"></label><button>Add student</button></form><p id="formMessage"></p></section>
+<section class="panel"><div class="tools"><div><h2>Class attendance</h2><p class="muted">Mark each student present or absent.</p></div><input id="searchInput" placeholder="Search students..."><button id="resetDayBtn" class="secondary">Reset attendance</button></div>
+<div class="table-wrap"><table><thead><tr><th>Student</th><th>Student ID</th><th>Status</th><th>Actions</th></tr></thead><tbody id="studentTableBody"><tr><td colspan="4" class="empty">No students added yet.</td></tr></tbody></table></div><p class="muted note">Records are saved in this browser using local storage.</p></section>
+<footer><strong>Briel Kian Dela Cruz</strong><span>Student ID: 25-0253 · OOP JavaScript Project</span></footer></main><script src="script.js"></script></body></html>
